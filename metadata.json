@@ -1,0 +1,5 @@
+{
+  "name": "Student Performance Predictor using Bayes’ Theorem",
+  "description": "A web application that predicts a student’s academic performance based on various input factors using a simulated Naive Bayes classification model. It includes features for students to get predictions and an admin panel to manage student data.",
+  "requestFramePermissions": []
+}
